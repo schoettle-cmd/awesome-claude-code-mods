@@ -23,15 +23,15 @@
 <section class="record" aria-labelledby="record-title"><h2 id="record-title">What the scan recorded</h2>
 <dl>
 
-    <dt>Observed events</dt><dd>Bash calls, ListAgents calls, every skill, Read calls, subagent spawns</dd>
-    <dt>Hooks</dt><dd><code>tool.call {tool=Bash}, tool.call {tool=ListAgents}, session.start, turn.complete, command.run {command=sessions}, ui.render {component=Pane, requestId=sessions}, skill.prompt, tool.call {tool=Read}, agent.spawn</code></dd>
+    <dt>Observed events</dt><dd>Bash calls, Poll calls, every tool call, REPL calls, ListAgents calls, subagent spawns</dd>
+    <dt>Hooks</dt><dd><code>tool.call {tool=Bash}, tool.call {tool=Poll}, tool.call, tool.call {tool=REPL}, turn.start, tool.call {tool=ListAgents}, session.start, turn.complete, command.run {command=sessions}, ui.render {component=Pane, requestId=sessions}, agent.spawn</code></dd>
     <dt>API calls</dt><dd><code>$.clock.every, $.command.register, $.process.run, $.session.cwd, $.session.id, $.ui.invalidate, $.ui.open, $.ui.resolve, $.ui.status</code></dd>
 
     <dt>Validation</dt><dd>Passed</dd>
 
 
-    <dt>Scanned revision</dt><dd><a href="https://github.com/avanturer/claude-bestpractice/tree/5067fdb07d4eefde1ae034ffb5de5a59568f82e5"><code>5067fdb07d4e</code></a></dd>
-    <dt>Marketplace passed</dt><dd><a href="https://github.com/avanturer/claude-bestpractice/blob/5067fdb07d4eefde1ae034ffb5de5a59568f82e5/.claude-plugin/marketplace.json">claude-bestpractice</a></dd></dl>
+    <dt>Scanned revision</dt><dd><a href="https://github.com/avanturer/claude-bestpractice/tree/198c43c947a93346e23d0f91b172e39fcc32e0c9"><code>198c43c947a9</code></a></dd>
+    <dt>Marketplace passed</dt><dd><a href="https://github.com/avanturer/claude-bestpractice/blob/198c43c947a93346e23d0f91b172e39fcc32e0c9/.claude-plugin/marketplace.json">claude-bestpractice</a></dd></dl>
 <p class="note">These are the hooks and API calls reported by <code>claude plugin validate</code>. Access levels describe the widest reach of those calls and are not safety ratings. Validation is a static check, not a runtime test, and a passing result does not prove that a mod works or is safe. <a href="/access/">What a mod can access and how the scan works</a>.</p></section>
 
 <section class="badge-snippet" aria-labelledby="badge-title"><h2 id="badge-title">Badge for your README</h2><p><img src="/badges/avanturer--claude-bestpractice--bestpractice-reach.svg" alt="Reach badge for bestpractice"> <img src="/badges/avanturer--claude-bestpractice--bestpractice-validates.svg" alt="Validation badge for bestpractice"></p><p>Authors can show the latest scan result in their README. Each badge links to this page.</p><pre><code>[![reach](https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/badges/avanturer--claude-bestpractice--bestpractice-reach.svg)](https://mods.aidojo.si/mods/avanturer--claude-bestpractice--bestpractice/)
